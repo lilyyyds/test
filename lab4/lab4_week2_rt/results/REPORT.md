@@ -9,15 +9,15 @@ Generated from: `/home/pi/lab4_git/lab4/lab4_week2_rt/results`, `/home/pi/lab4_g
 
 | kernel | program | elapsed (s) | instructions | cycles | IPC | branches | branch-misses | miss rate |
 |---|---|---|---|---|---|---|---|---|
-| rt | sort_v1 | 9.49977 | 10,172,610,100 | 14,042,424,781 | 0.72 | – | 327,669,237 | – |
-| rt | sort_v1_sorted | 4.10772 | 10,190,553,317 | 6,072,644,738 | 1.68 | – | 372,403 | – |
+| rt | sort_v1 | 9.41257 | 10,172,610,099 | 14,026,286,555 | 0.73 | – | 327,623,528 | – |
+| rt | sort_v1_sorted | 4.05826 | 10,190,553,320 | 6,044,603,754 | 1.69 | – | 373,543 | – |
 | stock | sort_v1 | 9.367997 | 10,172,610,258 | 14,019,614,625 | 0.73 | – | 327,721,699 | – |
 | stock | sort_v1_sorted | 4.0561 | 10,190,553,458 | 6,067,497,246 | 1.68 | – | 372,111 | – |
 
 - stock: sorting first makes the loop **2.31× faster**; branch-misses drop 881×.
 
-- rt: sorting first makes the loop **2.31× faster**; branch-misses drop 880×.
-- RT vs stock, unsorted: +1.4% elapsed time (RT targets latency, not throughput).
+- rt: sorting first makes the loop **2.32× faster**; branch-misses drop 877×.
+- RT vs stock, unsorted: +0.5% elapsed time (RT targets latency, not throughput).
 
 ## 2. cyclictest wake-up latency (µs)
 
@@ -26,9 +26,9 @@ Generated from: `/home/pi/lab4_git/lab4/lab4_week2_rt/results`, `/home/pi/lab4_g
 | stock | check_unloaded | 4 | 7.0 | **92** | 52 / 92 / 31 / 58 | 0 |
 | stock | hist_unloaded | 4 | 10.5 | **115** | 115 / 60 / 61 / 65 | 0 |
 | stock | hist_loaded | 5 | 12.8 | **72** | 54 / 72 / 56 / 70 | 0 |
-| rt | check_unloaded | 4 | 7.0 | **200** | 200 / 133 / 107 / 142 | 0 |
-| rt | hist_unloaded | 4 | 12.5 | **288** | 218 / 210 / 230 / 288 | 0 |
-| rt | hist_loaded | 6 | 12.0 | **262** | 256 / 262 / 215 / 247 | 0 |
+| rt | check_unloaded | 4 | 8.5 | **66** | 66 / 58 / 37 / 47 | 0 |
+| rt | hist_unloaded | 4 | 11.2 | **86** | 63 / 86 / 57 / 65 | 0 |
+| rt | hist_loaded | 6 | 10.5 | **89** | 45 / 48 / 42 / 89 | 0 |
 
 The max column matters most: averages are similar on both kernels, the worst case is not. Overflows are samples beyond the 500-bin histogram, so the true max is in the max column, not the chart.
 
