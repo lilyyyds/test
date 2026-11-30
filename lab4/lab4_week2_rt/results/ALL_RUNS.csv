@@ -1,0 +1,15 @@
+date,kernel,test,condition,thread,min_us,avg_us,max_us,overflows,elapsed_s,instructions,cycles,branches,branch_misses,ipc
+20261130_152724,rt,perf,sort_v1,,,,,,9.49977,10172610100,14042424781,NA,327669237,0.72
+20261130_152724,rt,perf,sort_v1_sorted,,,,,,4.10772,10190553317,6072644738,NA,372403,1.68
+20261130_152724,rt,cyclictest,check_unloaded,0,4,7,200,0,,,,,,
+20261130_152724,rt,cyclictest,check_unloaded,1,4,7,133,0,,,,,,
+20261130_152724,rt,cyclictest,check_unloaded,2,4,7,107,0,,,,,,
+20261130_152724,rt,cyclictest,check_unloaded,3,4,7,142,0,,,,,,
+20261130_152724,rt,cyclictest,hist_unloaded,0,4,13,218,0,,,,,,
+20261130_152724,rt,cyclictest,hist_unloaded,1,4,12,210,0,,,,,,
+20261130_152724,rt,cyclictest,hist_unloaded,2,4,12,230,0,,,,,,
+20261130_152724,rt,cyclictest,hist_unloaded,3,4,13,288,0,,,,,,
+20261130_152724,rt,cyclictest,hist_loaded,0,6,11,256,0,,,,,,
+20261130_152724,rt,cyclictest,hist_loaded,1,6,14,262,0,,,,,,
+20261130_152724,rt,cyclictest,hist_loaded,2,6,11,215,0,,,,,,
+20261130_152724,rt,cyclictest,hist_loaded,3,6,12,247,0,,,,,,
