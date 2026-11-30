@@ -25,9 +25,14 @@ elif [[ -d lab4_week1_stock/results ]]; then
 fi
 
 git add -A "${paths[@]}"
-if git diff --cached --quiet; then echo "Nothing new to upload."; exit 0; fi
-echo "Uploading:"; git diff --cached --stat | tail -15
-git commit -q -m "Lab 4 results: $(uname -r), $(date '+%Y-%m-%d %H:%M')" || exit 1
+if git diff --cached --quiet; then
+  git fetch -q origin 2>/dev/null
+  if [[ -z "$(git log --oneline @{u}..HEAD 2>/dev/null)" ]]; then echo "Nothing new to upload."; exit 0; fi
+  echo "Results already committed here but not on GitHub yet - pushing them now."
+else
+  echo "Uploading:"; git diff --cached --stat | tail -15
+  git commit -q -m "Lab 4 results: $(uname -r), $(date '+%Y-%m-%d %H:%M')" || exit 1
+fi
 git pull --rebase -q || { echo "git pull failed - fix the conflict, then run: git push"; exit 1; }
 if git push -q; then
   echo "Done: https://github.com/lilyyyds/test/tree/main/lab4"
