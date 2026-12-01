@@ -32,3 +32,7 @@ cd ~/lab4_git/lab4 && bash push_results.sh
 ```
 
 Pushing needs a GitHub token that can write, even though the repo is public. Create a fine-grained token at <https://github.com/settings/tokens?type=beta> with repository access set to `lilyyyds/test` only and **Contents: Read and write**. Run `git config --global credential.helper store` once, then use `lilyyyds` as the username and paste the token as the password. After that you won't be asked again.
+
+## Final report
+
+See [`lab4_week2_rt/LAB4_FINAL_REPORT.md`](lab4_week2_rt/LAB4_FINAL_REPORT.md) for the stock-vs-RT analysis (perf, cyclictest, and the oscilloscope tests still to do).
